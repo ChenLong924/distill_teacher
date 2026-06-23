@@ -1,0 +1,47 @@
+{
+  "project_id": "reading_distillation",
+  "workspace_dir": ".",
+  "source_dir": "source_materials",
+  "pages_glob": "*.jpg",
+  "video_file": "",
+  "frames_dir": "",
+  "artifacts_dir": "artifacts",
+  "output_dir": "distilled_output",
+  "cache_dir": ".cache/distillation",
+  "working_dir": ".workdir",
+  "project_language": "zh-CN",
+  "frame_batch_size": 12,
+  "transcript_batch_size": 24,
+  "provider_mode": "alibaba_deepseek",
+  "alibaba": {
+    "enabled": true,
+    "api_key_env": "DASHSCOPE_API_KEY",
+    "vl_model": "qwen-vl-ocr-latest",
+    "audio_model": "qwen3-asr-flash",
+    "app_name": "reading-distillation",
+    "timeout_seconds": 180,
+    "asr_chunk_seconds": 45,
+    "asr_audio_format": "mp3",
+    "use_stub_fallback": false,
+    "use_local_asr_fallback": true
+  },
+  "local_asr": {
+    "enabled": true,
+    "model_size": "small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "language": "en",
+    "vad_filter": true
+  },
+  "deepseek": {
+    "enabled": true,
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "base_url": "https://api.deepseek.com",
+    "timeout_seconds": 180,
+    "page_parser_model": "deepseek-v4-flash",
+    "page_aligner_model": "deepseek-v4-flash",
+    "question_aligner_model": "deepseek-v4-pro",
+    "temperature": 0.1,
+    "use_stub_fallback": false
+  }
+}

@@ -1,0 +1,82 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# --- 密钥与环境变量（切勿提交）---
+.env
+.env.*
+!.env.example
+
+# --- 项目缓存与临时工作目录 ---
+.cache/
+.workdir/
+
+# --- 原始素材（页图、视频、关键帧，体积大，仅保留在本机）---
+source_materials/
+
+# --- 流水线生成物（可重新跑脚本生成）---
+artifacts/
+distilled_output/
+.generated_doc_assets/
+teacher_showcase_report.html
+
+# --- 老师系统主包（纳入版本库，供 Part3 与部署使用）---
+# methodology_output/ 已改为跟踪；仅忽略本地 OCR/PDF 试验目录
+tmp_ocr_*/
+.tmp_pdf_tools/
+
+# --- 本地 Web 原型运行时产物 ---
+part3_teacher_web_prototype/uploads/
+part3_teacher_web_prototype/sessions/
+part3_teacher_web_prototype/generated/
+part3_teacher_web_prototype/ocr_work/
+part3_teacher_web_prototype/prompt_drafts/
+part3_teacher_web_prototype/pipeline_prompt_drafts/
+part3_teacher_web_prototype/*.log
+part3_teacher_web_prototype/server.stderr.log
+part3_teacher_web_prototype/server.stdout.log
+
+# --- 常见大体积媒体（防止误提交到子目录）---
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
+*.flac
+*.m4a
+
+# --- 编辑器 / IDE ---
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- 操作系统 ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# --- 杂项 ---
+*.log
+*.tmp
+*.temp
